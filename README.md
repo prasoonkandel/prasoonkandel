@@ -22,6 +22,7 @@
 
 ## Current Stack
 > I have worked with lots of programming languages, frameworks and tools but here are some of mine mostly used languages and technologies.
+
 <p>
   <img src="https://skillicons.dev/icons?i=py,cpp,c,js,html,css,fastapi,flask,vite,nodejs,npm,vercel,git,github,bash,mysql,arch,linux,vscode" />
 </p>
