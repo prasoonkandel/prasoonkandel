@@ -12,11 +12,11 @@
 
 ## About Me
 
-**I am Prasoon Kandel, currently in my sophomore year of my High School. I am a techie that loves mathematics and neuroscience. I use C++ as my primary programming language and Python to build cool applications. I can identify a problem, break it into simple steps and solve them step by step.
+I am Prasoon Kandel, currently in my sophomore year of my High School. I am a techie that loves mathematics and neuroscience. I use C++ as my primary programming language and Python to build cool applications. I can identify a problem, break it into simple steps and solve them step by step.
 
 I have won couple of tech competitions (ideathons, game jams etc) and organized few too. I was one of the organizers of Butwal's biggest U-18 game jam (Campfire Butwal)
 
-I enjoy reading books, listening to music and cycling beside coding and doing mathematics.**
+I enjoy reading books, listening to music and cycling beside coding and doing mathematics.
 
 ---
 
@@ -25,7 +25,8 @@ I enjoy reading books, listening to music and cycling beside coding and doing ma
 ---
 
 ## Current Stack
-> I have worked with lots of programming languages, frameworks and tools but here are some of mine mostly used languages and technologies.
+
+I have worked with lots of programming languages, frameworks and tools but here are some of mine mostly used languages and technologies.
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,cpp,c,js,html,css,fastapi,flask,vite,nodejs,npm,vercel,git,github,bash,mysql,arch,linux,vscode" />
