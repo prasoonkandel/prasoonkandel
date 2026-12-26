@@ -1,6 +1,6 @@
 # Prasoon Kandel
 
-> High School Student Developer (C++/Python) | Learning AI/ML, Data Science, Maths & DSA.
+> 15 | AI Dev and High School Student
 
 <p>
     <a href="https://prasoonkandel.com" target="_blank">
@@ -12,7 +12,11 @@
 
 ## About Me
 
-**I am a teen high school student from Butwal, Nepal. I am a self-taught software developer too. I mainly use C++ as my primary programming language, and I also use Python for AI/ML or data science related tasks and projects. I can build functional backend systems using Python (fastapi, flask) and UI for it using HTML/CSS/JS. I also love mathematics and science. I am currently studying Mathematics, DSA and AI/ML alongside my school studies.**
+**I am Prasoon Kandel, currently in my sophomore year of my High School. I am a techie that loves mathematics and neuroscience. I use C++ as my primary programming language and Python to build cool applications. I can identify a problem, break it into simple steps and solve them step by step.
+
+I have won couple of tech competitions (ideathons, game jams etc) and organized few too. I was one of the organizers of Butwal's biggest U-18 game jam (Campfire Butwal)
+
+I enjoy reading books, listening to music and cycling beside coding and doing mathematics.**
 
 ---
 
