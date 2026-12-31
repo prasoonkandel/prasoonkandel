@@ -1,6 +1,6 @@
 # Prasoon Kandel
 
-> 15 | AI Dev and High School Student 🐇🇳🇵
+> 15 | AI Dev and High School Student
 
 <p>
     <a href="https://prasoonkandel.com" target="_blank">
